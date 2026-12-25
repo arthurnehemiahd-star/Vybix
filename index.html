@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="VYBIX — Discover films, share stories and watch together.">
+  <title>VYBIX — Stories bring us together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" data-page="home" aria-label="VYBIX home">
+      <span class="brand-mark">V</span><span class="brand-name">VYBIX<span>.</span></span>
+    </a>
+
+    <div class="sidebar-label">MENU</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Discover</button>
+      <button class="nav-link" data-page="explore"><span class="nav-icon">◈</span>Explore</button>
+      <button class="nav-link" data-page="channels"><span class="nav-icon">▤</span>Channels</button>
+      <button class="nav-link" data-page="groups"><span class="nav-icon">◉</span>Groups</button>
+      <button class="nav-link" data-page="watch"><span class="nav-icon">▷</span>Watch together<span class="nav-badge">LIVE</span></button>
+    </nav>
+
+    <div class="sidebar-label library-label">YOUR LIBRARY</div>
+    <nav class="side-nav" aria-label="Your library">
+      <button class="nav-link" data-page="saved"><span class="nav-icon">♡</span>Saved</button>
+      <button class="nav-link" data-page="history"><span class="nav-icon">◷</span>Recently watched</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-promo">
+        <span class="eyebrow">MAKE IT A MOMENT</span>
+        <h3>Good stories are better together.</h3>
+        <button class="promo-button" data-page="watch">Start a watch room <span>↗</span></button>
+      </div>
+      <button class="profile-button" type="button">
+        <span class="avatar">G</span>
+        <span class="profile-copy"><strong>Guest account</strong><small>Preview mode</small></span>
+        <span class="profile-menu">•••</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar">
+      <div class="mobile-brand"><span class="brand-mark">V</span><span class="brand-name">VYBIX<span>.</span></span></div>
+      <label class="search-box">
+        <span class="search-icon">⌕</span>
+        <input id="globalSearch" type="search" placeholder="Search films, channels, creators..." autocomplete="off">
+        <span class="search-shortcut">CTRL K</span>
+      </label>
+      <div class="top-actions">
+        <button class="icon-button notification-button" aria-label="Notifications" title="Notifications">♧</button>
+        <button class="create-button" id="openShare">＋ <span>Share</span></button>
+        <span class="top-avatar">G</span>
+      </div>
+    </header>
+
+    <div class="page-content">
+      <section class="welcome-row">
+        <div>
+          <div class="eyebrow"><span class="status-dot"></span> THE WORLD OF CINEMA, CONNECTED</div>
+          <h1 id="pageTitle">Stories worth <span>sharing.</span></h1>
+          <p id="pageSubtitle">Discover something incredible. Bring everyone along.</p>
+        </div>
+        <div class="date-label">VYBIX / YOUR UNIVERSE</div>
+      </section>
+
+      <section class="hero" aria-label="Featured experience">
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <div class="hero-kicker"><span class="live-dot"></span> YOUR NEXT OBSESSION STARTS HERE</div>
+          <div class="hero-tag">WELCOME TO VYBIX</div>
+          <h2>Stories bring<br>us <em>together.</em></h2>
+          <p>Discover remarkable films, find your people and make every watch a shared experience.</p>
+          <div class="hero-actions">
+            <button class="button-primary" data-page="explore"><span class="play-triangle">▶</span> Explore films</button>
+            <button class="button-ghost" data-page="watch">Watch together <span>↗</span></button>
+          </div>
+        </div>
+        <div class="hero-side-label">DISCOVER · CONNECT · WATCH</div>
+        <div class="hero-index">V / 001</div>
+      </section>
+
+      <section class="quick-links" aria-label="Explore VYBIX">
+        <button class="quick-link" data-page="explore"><span class="quick-icon">◈</span><span><strong>Discover films</strong><small>Find your next favourite</small></span><b>↗</b></button>
+        <button class="quick-link" data-page="channels"><span class="quick-icon">▤</span><span><strong>Join channels</strong><small>Follow stories you love</small></span><b>↗</b></button>
+        <button class="quick-link" data-page="groups"><span class="quick-icon">◎</span><span><strong>Meet your people</strong><small>Find your community</small></span><b>↗</b></button>
+        <button class="quick-link" data-page="watch"><span class="quick-icon">▷</span><span><strong>Watch together</strong><small>Share the moment</small></span><b>↗</b></button>
+      </section>
+
+      <section class="content-section" id="featuredSection">
+        <div class="section-heading">
+          <div><div class="eyebrow">HANDPICKED FOR THE CURIOUS</div><h2>Explore the collection</h2></div>
+          <button class="text-link" data-page="explore">Explore all <span>↗</span></button>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter films">
+          <button class="filter-chip active" data-filter="All">All</button>
+          <button class="filter-chip" data-filter="Film">Films</button>
+          <button class="filter-chip" data-filter="Short">Short films</button>
+          <button class="filter-chip" data-filter="Documentary">Documentaries</button>
+          <button class="filter-chip" data-filter="Animation">Animation</button>
+        </div>
+
+        <div class="movie-grid" id="movieGrid">
+          <article class="movie-card" data-category="Film">
+            <button class="movie-art art-one" type="button" aria-label="The Unknown film concept">
+              <span class="art-number">VYBIX ORIGINAL / 01</span><span class="art-title">THE<br>UNKNOWN</span><span class="art-open">VIEW TITLE ↗</span>
+            </button>
+            <div class="movie-info"><div><h3>The Unknown</h3><p>Mystery · Film concept</p></div><button class="save-button" aria-label="Save The Unknown">♡</button></div>
+            <span class="movie-type">FEATURED COLLECTION</span>
+          </article>
+          <article class="movie-card" data-category="Short">
+            <button class="movie-art art-two" type="button" aria-label="Beyond the Light short film concept">
+              <span class="art-number">VYBIX ORIGINAL / 02</span><span class="art-title">BEYOND<br>THE LIGHT</span><span class="art-open">VIEW TITLE ↗</span>
+            </button>
+            <div class="movie-info"><div><h3>Beyond the Light</h3><p>Drama · Short film</p></div><button class="save-button" aria-label="Save Beyond the Light">♡</button></div>
+            <span class="movie-type">SHORT FILM</span>
+          </article>
+          <article class="movie-card" data-category="Documentary">
+            <button class="movie-art art-three" type="button" aria-label="Last Horizon documentary concept">
+              <span class="art-number">VYBIX ORIGINAL / 03</span><span class="art-title">LAST<br>HORIZON</span><span class="art-open">VIEW TITLE ↗</span>
+            </button>
+            <div class="movie-info"><div><h3>Last Horizon</h3><p>Nature · Documentary</p></div><button class="save-button" aria-label="Save Last Horizon">♡</button></div>
+            <span class="movie-type">DOCUMENTARY</span>
+          </article>
+          <article class="movie-card" data-category="Film">
+            <button class="movie-art art-four" type="button" aria-label="After the Fall film concept">
+              <span class="art-number">VYBIX ORIGINAL / 04</span><span class="art-title">AFTER<br>THE FALL</span><span class="art-open">VIEW TITLE ↗</span>
+            </button>
+            <div class="movie-info"><div><h3>After the Fall</h3><p>Thriller · Film concept</p></div><button class="save-button" aria-label="Save After the Fall">♡</button></div>
+            <span class="movie-type">FEATURED COLLECTION</span>
+          </article>
+        </div>
+        <p class="demo-note">These are concept titles for the interface preview, not published films.</p>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT WATCH</div><h2>Made for every mood</h2></div></div>
+        <div class="mood-grid">
+          <button class="mood-card mood-thriller" data-filter-jump="Film"><span>01 / EDGE OF YOUR SEAT</span><strong>Thrillers</strong><b>Explore ↗</b></button>
+          <button class="mood-card mood-real" data-filter-jump="Documentary"><span>02 / STORIES THAT MATTER</span><strong>Real stories</strong><b>Explore ↗</b></button>
+          <button class="mood-card mood-short" data-filter-jump="Short"><span>03 / BIG IDEAS, SHORT RUNS</span><strong>Short films</strong><b>Explore ↗</b></button>
+        </div>
+      </section>
+
+      <section class="lower-grid">
+        <div class="content-section community-section">
+          <div class="section-heading"><div><div class="eyebrow">YOUR PEOPLE</div><h2>Communities</h2></div><button class="text-link" data-page="channels">Discover <span>↗</span></button></div>
+          <div class="community-list">
+            <div class="community-row"><div class="community-avatar purple">C</div><div class="community-copy"><strong>Cinema Society</strong><small>Film discussions · Public</small></div><span class="community-members">COMMUNITY</span><button class="join-button">Join</button></div>
+            <div class="community-row"><div class="community-avatar blue">S</div><div class="community-copy"><strong>Short Film Studio</strong><small>Independent creators · Public</small></div><span class="community-members">CHANNEL</span><button class="join-button">Join</button></div>
+            <div class="community-row"><div class="community-avatar pink">D</div><div class="community-copy"><strong>Documentary World</strong><small>Real stories · Public</small></div><span class="community-members">CHANNEL</span><button class="join-button">Join</button></div>
+          </div>
+        </div>
+        <div class="watch-card">
+          <div class="watch-card-glow"></div><div class="eyebrow">THE SHARED EXPERIENCE</div>
+          <div class="watch-symbol">▷</div>
+          <h2>Press play.<br><span>Be there together.</span></h2>
+          <p>Create a watch room and invite friends to experience a film in sync.</p>
+          <button class="button-primary" data-page="watch">Discover watch rooms <span>↗</span></button>
+          <div class="watch-card-foot">WATCH TOGETHER / VYBIX</div>
+        </div>
+      </section>
+
+      <footer class="footer"><span>© 2026 VYBIX. CINEMA, CONNECTED.</span><span>BUILT FOR THE LOVE OF STORIES.</span></footer>
+    </div>
+  </main>
+</div>
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <button class="active" data-page="home"><span>⌂</span>Home</button>
+  <button data-page="explore"><span>◈</span>Explore</button>
+  <button data-page="channels"><span>▤</span>Channels</button>
+  <button data-page="watch"><span>▷</span>Watch</button>
+  <button data-page="saved"><span>♡</span>Saved</button>
+</nav>
+
+<div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareHeading">
+  <div class="modal">
+    <button class="modal-close" id="closeShare" aria-label="Close">×</button>
+    <div class="eyebrow">CONTRIBUTE TO THE COMMUNITY</div>
+    <h2 id="shareHeading">Share something <span>worth watching.</span></h2>
+    <p>Share a link to a film or video you own or are authorized to distribute.</p>
+    <form id="shareForm">
+      <label for="shareTitle">Title</label><input id="shareTitle" type="text" placeholder="Give your post a title" required>
+      <label for="shareUrl">Video or film link</label><input id="shareUrl" type="url" placeholder="https://..." required>
+      <label for="shareDescription">Description</label><textarea id="shareDescription" placeholder="Tell the community about it"></textarea>
+      <button class="button-primary modal-submit" type="submit">Preview share <span>↗</span></button>
+    </form>
+    <p class="modal-footnote">Preview only. Content is not uploaded or published yet.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
